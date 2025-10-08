@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(source:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(./venv/bin/python snake_game.py)",
+      "Bash(./venv/bin/pip install pygame)",
+      "Bash(./venv/bin/python --version)",
+      "Bash(./venv/bin/python -c \"import sys; print(sys.path)\")",
+      "Bash(python3.10:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
